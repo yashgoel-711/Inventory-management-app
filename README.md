@@ -2,7 +2,7 @@ Built an inventory management application using html , css and vanilla js.
 
 key features :
 
-1. seperation of concerns using iframes and sinle source of command.
+1. seperation of concerns using iframes and single source of command.
 
 2. communication of iframes across the documents using URL params.
 
